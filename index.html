@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="포켓몬스터 망나뇽 소개 - 드래곤 타입의 전설적인 포켓몬">
+  <title>망나뇽 Dragonite | 포켓몬 도감</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐉</text></svg>">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🐉</span>
+          <span class="logo-text">Dragonite</span>
+        </a>
+        
+        <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">홈</a></li>
+          <li><a href="#about" class="nav-link">소개</a></li>
+          <li><a href="#stats" class="nav-link">능력치</a></li>
+          <li><a href="#evolution" class="nav-link">진화</a></li>
+          <li><a href="#moves" class="nav-link">기술</a></li>
+          <li><a href="#gallery" class="nav-link">갤러리</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="type-badge dragon">드래곤</span>
+            <span class="type-badge flying">비행</span>
+          </div>
+          <p class="hero-number">No. 149</p>
+          <h1 class="hero-name">
+            망나뇽
+            <span class="hero-name-en">Dragonite</span>
+          </h1>
+          <p class="hero-description">
+            바다에서 조난당한 사람을 육지까지 데려다 주었다는 이야기가 전해져 내려온다.
+            마하 2로 날 수 있는 전설의 드래곤 포켓몬.
+          </p>
+          <div class="hero-info">
+            <div class="info-item">
+              <span class="info-label">분류</span>
+              <span class="info-value">드래곤포켓몬</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">신장</span>
+              <span class="info-value">2.2m</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">체중</span>
+              <span class="info-value">210.0kg</span>
+            </div>
+          </div>
+          <a href="#about" class="btn btn-primary">
+            자세히 보기
+            <span class="btn-arrow">↓</span>
+          </a>
+        </div>
+        
+        <div class="hero-image">
+          <div class="hero-image-wrapper">
+            <img src="./images/dragonite-main.png">
+            <div class="image-placeholder" style="display:none;">
+              <span>🐉</span>
+              <p>dragonite-main.png</p>
+            </div>
+          </div>
+          <div class="hero-glow"></div>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        <span>스크롤</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">ABOUT</span>
+          <h2 class="section-title">망나뇽이란?</h2>
+          <p class="section-subtitle">전설의 드래곤 포켓몬을 알아보자</p>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="card-icon">🌊</div>
+            <h3>구조의 영웅</h3>
+            <p>
+              16시간 만에 지구를 한 바퀴 돌 수 있는 능력을 가졌다.
+              바다에서 조난당한 배나 사람을 발견하면 육지까지 데려다준다는 
+              마음씨 착한 포켓몬이다.
+            </p>
+          </div>
+          
+          <div class="about-card">
+            <div class="card-icon">✈️</div>
+            <h3>초음속 비행</h3>
+            <p>
+              음속을 초월하는 마하 2의 속도로 비행할 수 있다.
+              뇌우 속을 날아다니는 모습이 목격되기도 하며,
+              어떤 폭풍우도 두려워하지 않는다.
+            </p>
+          </div>
+          
+          <div class="about-card">
+            <div class="card-icon">🏝️</div>
+            <h3>신비의 서식지</h3>
+            <p>
+              평소에는 바다 어딘가의 섬에 동족들과 함께 살고 있다고 한다.
+              매우 희귀해서 '환상의 포켓몬'으로 불리기도 했다.
+            </p>
+          </div>
+          
+          <div class="about-card">
+            <div class="card-icon">💪</div>
+            <h3>압도적인 힘</h3>
+            <p>
+              귀여운 외모와 달리 엄청난 괴력의 소유자.
+              폭풍을 일으킬 수 있을 정도의 파워를 가지고 있으며,
+              한 번 화나면 무서운 포켓몬이다.
+            </p>
+          </div>
+        </div>
+        
+        <div class="pokedex-entry">
+          <div class="pokedex-screen">
+            <div class="pokedex-header">
+              <span class="pokedex-light"></span>
+              <span class="pokedex-title">포켓몬 도감</span>
+            </div>
+            <div class="pokedex-content">
+              <p class="pokedex-text" id="pokedexText">
+                "아주 드물게 발견되는 포켓몬. 바다에서 조난당한 사람을 구해주었다는 전설이 있다."
+              </p>
+              <div class="pokedex-buttons">
+                <button class="pokedex-btn active" data-entry="red">레드</button>
+                <button class="pokedex-btn" data-entry="gold">골드</button>
+                <button class="pokedex-btn" data-entry="crystal">크리스탈</button>
+                <button class="pokedex-btn" data-entry="sword">소드</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STATS ==================== -->
+    <section class="section section-alt" id="stats">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">STATS</span>
+          <h2 class="section-title">능력치</h2>
+          <p class="section-subtitle">망나뇽의 종족값과 특성</p>
+        </div>
+        
+        <div class="stats-container">
+          <div class="stats-visual">
+            <div class="stat-hexagon">
+              <canvas id="statsChart" width="300" height="300"></canvas>
+            </div>
+            <div class="total-stats">
+              <span class="total-label">종족값 합계</span>
+              <span class="total-value">600</span>
+            </div>
+          </div>
+          
+          <div class="stats-bars">
+            <div class="stat-bar-item">
+              <div class="stat-bar-header">
+                <span class="stat-name">HP</span>
+                <span class="stat-value">91</span>
+              </div>
+              <div class="stat-bar">
+                <div class="stat-bar-fill hp" data-value="91"></div>
+              </div>
+            </div>
+            
+            <div class="stat-bar-item">
+              <div class="stat-bar-header">
+                <span class="stat-name">공격</span>
+                <span class="stat-value">134</span>
+              </div>
+              <div class="stat-bar">
+                <div class="stat-bar-fill attack" data-value="134"></div>
+              </div>
+            </div>
+            
+            <div class="stat-bar-item">
+              <div class="stat-bar-header">
+                <span class="stat-name">방어</span>
+                <span class="stat-value">95</span>
+              </div>
+              <div class="stat-bar">
+                <div class="stat-bar-fill defense" data-value="95"></div>
+              </div>
+            </div>
+            
+            <div class="stat-bar-item">
+              <div class="stat-bar-header">
+                <span class="stat-name">특수공격</span>
+                <span class="stat-value">100</span>
+              </div>
+              <div class="stat-bar">
+                <div class="stat-bar-fill sp-attack" data-value="100"></div>
+              </div>
+            </div>
+            
+            <div class="stat-bar-item">
+              <div class="stat-bar-header">
+                <span class="stat-name">특수방어</span>
+                <span class="stat-value">100</span>
+              </div>
+              <div class="stat-bar">
+                <div class="stat-bar-fill sp-defense" data-value="100"></div>
+              </div>
+            </div>
+            
+            <div class="stat-bar-item">
+              <div class="stat-bar-header">
+                <span class="stat-name">스피드</span>
+                <span class="stat-value">80</span>
+              </div>
+              <div class="stat-bar">
+                <div class="stat-bar-fill speed" data-value="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="ability-cards">
+          <div class="ability-card">
+            <div class="ability-header">
+              <span class="ability-type">특성</span>
+              <h4 class="ability-name">정신력</h4>
+            </div>
+            <p class="ability-desc">풀죽음 상태가 되지 않는다.</p>
+          </div>
+          
+          <div class="ability-card hidden-ability">
+            <div class="ability-header">
+              <span class="ability-type">숨겨진 특성</span>
+              <h4 class="ability-name">멀티스케일</h4>
+            </div>
+            <p class="ability-desc">HP가 꽉 찼을 때 받는 데미지가 절반이 된다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EVOLUTION ==================== -->
+    <section class="section" id="evolution">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">EVOLUTION</span>
+          <h2 class="section-title">진화 과정</h2>
+          <p class="section-subtitle">미뇽에서 망나뇽까지</p>
+        </div>
+        
+        <div class="evolution-chain">
+          <!-- 미뇽 -->
+          <div class="evolution-stage">
+            <div class="pokemon-card">
+              <div class="pokemon-image">
+                <img src="./images/dratini.png">
+                <div class="image-placeholder" style="display:none;">
+                  <span>🐍</span>
+                  <p>dratini.png</p>
+                </div>
+              </div>
+              <div class="pokemon-info">
+                <span class="pokemon-number">No. 147</span>
+                <h4 class="pokemon-name">미뇽</h4>
+                <span class="pokemon-name-en">Dratini</span>
+                <div class="pokemon-types">
+                  <span class="type-badge dragon small">드래곤</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="evolution-arrow">
+            <div class="arrow-line"></div>
+            <div class="evolution-condition">
+              <span>Lv. 30</span>
+            </div>
+          </div>
+          
+          <!-- 신뇽 -->
+          <div class="evolution-stage">
+            <div class="pokemon-card">
+              <div class="pokemon-image">
+                <img src="./images/dragonair.png">
+                <div class="image-placeholder" style="display:none;">
+                  <span>🐲</span>
+                  <p>dragonair.png</p>
+                </div>
+              </div>
+              <div class="pokemon-info">
+                <span class="pokemon-number">No. 148</span>
+                <h4 class="pokemon-name">신뇽</h4>
+                <span class="pokemon-name-en">Dragonair</span>
+                <div class="pokemon-types">
+                  <span class="type-badge dragon small">드래곤</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="evolution-arrow">
+            <div class="arrow-line"></div>
+            <div class="evolution-condition">
+              <span>Lv. 55</span>
+            </div>
+          </div>
+          
+          <!-- 망나뇽 -->
+          <div class="evolution-stage final">
+            <div class="pokemon-card highlight">
+              <div class="pokemon-image">
+                <img src="./images/dragonite-main.png">
+                <div class="image-placeholder" style="display:none;">
+                  <span>🐉</span>
+                  <p>dragonite-main.png</p>
+                </div>
+              </div>
+              <div class="pokemon-info">
+                <span class="pokemon-number">No. 149</span>
+                <h4 class="pokemon-name">망나뇽</h4>
+                <span class="pokemon-name-en">Dragonite</span>
+                <div class="pokemon-types">
+                  <span class="type-badge dragon small">드래곤</span>
+                  <span class="type-badge flying small">비행</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="evolution-note">
+          <p>💡 <strong>진화 팁:</strong> 신뇽이 레벨 55에서 망나뇽으로 진화하며, 이는 1세대 포켓몬 중 가장 늦은 진화 레벨입니다!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MOVES ==================== -->
+    <section class="section section-alt" id="moves">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">MOVES</span>
+          <h2 class="section-title">대표 기술</h2>
+          <p class="section-subtitle">망나뇽이 배우는 강력한 기술들</p>
+        </div>
+        
+        <div class="moves-filter">
+          <button class="move-filter-btn active" data-type="all">전체</button>
+          <button class="move-filter-btn" data-type="dragon">드래곤</button>
+          <button class="move-filter-btn" data-type="flying">비행</button>
+          <button class="move-filter-btn" data-type="normal">노말</button>
+          <button class="move-filter-btn" data-type="other">기타</button>
+        </div>
+        
+        <div class="moves-grid">
+          <!-- 역린 -->
+          <div class="move-card" data-type="dragon">
+            <div class="move-header">
+              <span class="type-badge dragon">드래곤</span>
+              <span class="move-category physical">물리</span>
+            </div>
+            <h4 class="move-name">역린</h4>
+            <p class="move-name-en">Outrage</p>
+            <div class="move-stats">
+              <div class="move-stat">
+                <span class="move-stat-label">위력</span>
+                <span class="move-stat-value">120</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">명중</span>
+                <span class="move-stat-value">100</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">PP</span>
+                <span class="move-stat-value">10</span>
+              </div>
+            </div>
+            <p class="move-desc">2~3턴 동안 난동을 부린 뒤 혼란에 빠진다.</p>
+          </div>
+          
+          <!-- 용성군 -->
+          <div class="move-card" data-type="dragon">
+            <div class="move-header">
+              <span class="type-badge dragon">드래곤</span>
+              <span class="move-category special">특수</span>
+            </div>
+            <h4 class="move-name">용성군</h4>
+            <p class="move-name-en">Draco Meteor</p>
+            <div class="move-stats">
+              <div class="move-stat">
+                <span class="move-stat-label">위력</span>
+                <span class="move-stat-value">130</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">명중</span>
+                <span class="move-stat-value">90</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">PP</span>
+                <span class="move-stat-value">5</span>
+              </div>
+            </div>
+            <p class="move-desc">혜성을 떨어뜨린다. 사용 후 특수공격이 2단계 떨어진다.</p>
+          </div>
+          
+          <!-- 신속 -->
+          <div class="move-card" data-type="normal">
+            <div class="move-header">
+              <span class="type-badge normal">노말</span>
+              <span class="move-category physical">물리</span>
+            </div>
+            <h4 class="move-name">신속</h4>
+            <p class="move-name-en">Extreme Speed</p>
+            <div class="move-stats">
+              <div class="move-stat">
+                <span class="move-stat-label">위력</span>
+                <span class="move-stat-value">80</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">명중</span>
+                <span class="move-stat-value">100</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">PP</span>
+                <span class="move-stat-value">5</span>
+              </div>
+            </div>
+            <p class="move-desc">눈에 보이지 않는 엄청난 속도로 공격. 선제공격 +2.</p>
+          </div>
+          
+          <!-- 폭풍 -->
+          <div class="move-card" data-type="flying">
+            <div class="move-header">
+              <span class="type-badge flying">비행</span>
+              <span class="move-category special">특수</span>
+            </div>
+            <h4 class="move-name">폭풍</h4>
+            <p class="move-name-en">Hurricane</p>
+            <div class="move-stats">
+              <div class="move-stat">
+                <span class="move-stat-label">위력</span>
+                <span class="move-stat-value">110</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">명중</span>
+                <span class="move-stat-value">70</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">PP</span>
+                <span class="move-stat-value">10</span>
+              </div>
+            </div>
+            <p class="move-desc">강렬한 바람으로 공격. 30% 확률로 혼란.</p>
+          </div>
+          
+          <!-- 용의춤 -->
+          <div class="move-card" data-type="dragon">
+            <div class="move-header">
+              <span class="type-badge dragon">드래곤</span>
+              <span class="move-category status">변화</span>
+            </div>
+            <h4 class="move-name">용의춤</h4>
+            <p class="move-name-en">Dragon Dance</p>
+            <div class="move-stats">
+              <div class="move-stat">
+                <span class="move-stat-label">위력</span>
+                <span class="move-stat-value">—</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">명중</span>
+                <span class="move-stat-value">—</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">PP</span>
+                <span class="move-stat-value">20</span>
+              </div>
+            </div>
+            <p class="move-desc">신비한 춤으로 공격과 스피드를 1단계 올린다.</p>
+          </div>
+          
+          <!-- 냉동빔 -->
+          <div class="move-card" data-type="other">
+            <div class="move-header">
+              <span class="type-badge ice">얼음</span>
+              <span class="move-category special">특수</span>
+            </div>
+            <h4 class="move-name">냉동빔</h4>
+            <p class="move-name-en">Ice Beam</p>
+            <div class="move-stats">
+              <div class="move-stat">
+                <span class="move-stat-label">위력</span>
+                <span class="move-stat-value">90</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">명중</span>
+                <span class="move-stat-value">100</span>
+              </div>
+              <div class="move-stat">
+                <span class="move-stat-label">PP</span>
+                <span class="move-stat-value">10</span>
+              </div>
+            </div>
+            <p class="move-desc">얼음 광선을 발사. 10% 확률로 얼림.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">GALLERY</span>
+          <h2 class="section-title">갤러리</h2>
+          <p class="section-subtitle">망나뇽의 다양한 모습</p>
+        </div>
+        
+        <div class="gallery-grid">
+          <div class="gallery-item large">
+            <img src="./images/dragonite-main.png">
+            <div class="image-placeholder" style="display:none;">
+              <span>🐉</span>
+              <p>dragonite-main.png</p>
+            </div>
+            <div class="gallery-overlay">
+              <span>기본 모습</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item">
+            <img src="./images/dragonite-flying.png">
+            <div class="image-placeholder" style="display:none;">
+              <span>✈️</span>
+              <p>dragonite-flying.png</p>
+            </div>
+            <div class="gallery-overlay">
+              <span>비행 모습</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item">
+            <img src="./images/dragonite-attack.png">
+            <div class="image-placeholder" style="display:none;">
+              <span>💥</span>
+              <p>dragonite-attack.png</p>
+            </div>
+            <div class="gallery-overlay">
+              <span>공격 모습</span>
+            </div>
+          </div>
+          
+          <div class="gallery-item wide">
+            <div class="shiny-compare">
+              <div class="shiny-normal">
+                <span class="shiny-label">일반</span>
+                <div class="shiny-img">🐉</div>
+              </div>
+              <div class="shiny-version">
+                <span class="shiny-label">✨ 이로치</span>
+                <div class="shiny-img shiny">🐉</div>
+              </div>
+            </div>
+            <div class="gallery-overlay">
+              <span>일반 vs 이로치</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FUN FACTS ==================== -->
+    <section class="section section-alt" id="facts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">FUN FACTS</span>
+          <h2 class="section-title">재미있는 사실</h2>
+          <p class="section-subtitle">망나뇽에 대해 몰랐던 것들</p>
+        </div>
+        
+        <div class="facts-slider">
+          <div class="facts-track" id="factsTrack">
+            <div class="fact-card">
+              <span class="fact-number">01</span>
+              <h4>원조 600족</h4>
+              <p>망나뇽은 포켓몬스터 1세대부터 등장한 최초의 600족(종족값 합계 600) 포켓몬이다.</p>
+            </div>
+            
+            <div class="fact-card">
+              <span class="fact-number">02</span>
+              <h4>애니메이션의 스타</h4>
+              <p>포켓몬스터 애니메이션에서 목호(관장)의 에이스 포켓몬으로 등장하며 강렬한 인상을 남겼다.</p>
+            </div>
+            
+            <div class="fact-card">
+              <span class="fact-number">03</span>
+              <h4>디자인 변화</h4>
+              <p>미뇽, 신뇽의 뱀 같은 모습에서 완전히 다른 귀여운 공룡 모습으로 변한다.</p>
+            </div>
+            
+            <div class="fact-card">
+              <span class="fact-number">04</span>
+              <h4>택배 기사?</h4>
+              <p>포켓몬 GO에서 망나뇽이 택배를 배달하는 이벤트가 있었으며, 한국에서는 '망나뇽 택배'로 화제가 되었다.</p>
+            </div>
+            
+            <div class="fact-card">
+              <span class="fact-number">05</span>
+              <h4>숨겨진 강점</h4>
+              <p>숨겨진 특성 '멀티스케일' 덕분에 대전에서 매우 강력하며, HP가 풀일 때 받는 피해가 절반이 된다.</p>
+            </div>
+          </div>
+          
+          <div class="facts-nav">
+            <button class="facts-btn prev" id="factsPrev">←</button>
+            <div class="facts-dots" id="factsDots"></div>
+            <button class="facts-btn next" id="factsNext">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">🐉</span>
+          <span>Dragonite Fan Page</span>
+        </div>
+        <p class="footer-disclaimer">
+          이 사이트는 팬이 만든 비공식 사이트입니다.<br>
+          포켓몬스터는 Nintendo, Game Freak, Creatures의 상표입니다.
+        </p>
+        <p class="footer-copyright">
+          © <span id="currentYear"></span> Made with 💜 for Dragonite
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="맨 위로">
+    ↑
+  </button>
+
+  <!-- JavaScript -->
+  <script ./images/="script.js"></script>
+</body>
+</html>
